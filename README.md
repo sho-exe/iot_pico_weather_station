@@ -64,3 +64,4 @@ MQ-7   | Raw: 45755 | GP26: 2.30 V | AO: 4.61 V
 - [x] **Phase 2:** Combined MicroPython sensor test script (`src/sensor_test.py`)
 - [ ] **Phase 3:** Wi-Fi & ThingSpeak cloud data logging (add credentials in a gitignored `secrets.py`)
 - [ ] **Phase 4:** Web monitoring frontend / dashboard
+- [ ] **Phase 5:** Enclosure design & assembly (`enclosure/`)
